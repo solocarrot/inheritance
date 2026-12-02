@@ -26,6 +26,38 @@ int main(int argc, char* argv[])
 	}
 	instream.close();
 	
+	//읽는myarraylist가 끝났다치고
+
+	bool isRunning;
+	//[1] View all / [2] Search / [3] Insert New / [4] Modify / [5] Delete / [6] Exit 
+	while (isRunning)
+	{
+		int input;
+		cin >> input;
+		switch (input)
+		{
+		case 1:
+			//myArr.printOut();
+			break;
+		case 2:
+			cout << "Input Cousre : ";
+			string searchWord;
+			cin >> searchWord;
+			for (int i = 0; i < myArr.getSize(); i++)
+			{
+				if (searchWord != myArr[i].getCourse()) continue;
+				//continue는 웬만하면 쓰지말기
+			}
+			break;
+		case 6:
+			isRunning = false;
+			break;
+
+		}
+
+	}
+
+
 }
 
 //할것 1. 학생 한종류더 만들어서 구현하고 테스트해보기 txt에 있는 값들 클래스에 맞게 잘들어가지나(?) 클래스에맞게어케넣지?
