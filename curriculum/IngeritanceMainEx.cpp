@@ -25,6 +25,7 @@ int main(int argc, char* argv[])
 		myArr.input(line);
 	}
 	instream.close();
+	
 }
 
 //할것 1. 학생 한종류더 만들어서 구현하고 테스트해보기 txt에 있는 값들 클래스에 맞게 잘들어가지나(?) 클래스에맞게어케넣지?

@@ -11,7 +11,8 @@ private:
 
 public:
 	Gifted();
-	Gifted(const string& theName, const string& theKey, const string& subject, const string& phoneNum, const string&, const string&, const string&);
+	Gifted(const string& theName, const string& theKey, const string& theSubject, const string& thePhoneNum, const string& theProgram, const string& theParentName, const string& theParentPhoneNum ,
+		const string& theMiddleShcool);
 	
-
+	void printOut() const;
 };

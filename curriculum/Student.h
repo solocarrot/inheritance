@@ -10,15 +10,16 @@ private:
 	string name;
 	string phoneNum;
 	string subject;
-	string degree;
+	string program;
 
 public:
 	Student();
-	Student(const string& theName, const string& subject, const string& phoneNum, const string& degree);
+	Student(const string& theName, const string& theSubject, const string& thePhoneNum, const string& theProgram);
 	
-	void printDegree() const;
+	void printProgram() const;
 	void printSubNName() const;
 	void printPhoneNum() const;
+	void printName() const;
 	string getName() const;
 	string getSubject() const;
 	string getPhoneNum() const;

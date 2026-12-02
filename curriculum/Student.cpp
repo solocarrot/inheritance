@@ -2,12 +2,12 @@
 
 Student::Student()
 	:name("NoName"), subject("noSubject"), phoneNum("noPhoneNum") { }
-Student::Student(const string& theName, const string& theSubject, const string& thePhoneNum, const string& theDegree)
-	:name(theName), subject(theSubject), phoneNum(thePhoneNum) ,degree(theDegree) { }
+Student::Student(const string& theName, const string& theSubject, const string& thePhoneNum, const string& theProgram)
+	:name(theName), subject(theSubject), phoneNum(thePhoneNum) ,program(theProgram) { }
 
 void Student::printSubNName() const
 {
-	cout << "[" << subject << "] " << name;
+	cout << "[" << subject << "]";
 }
 
 void Student::printPhoneNum() const		
@@ -15,7 +15,13 @@ void Student::printPhoneNum() const
 	cout << phoneNum;
 }
 
-void Student::printDegree() const
+void Student::printProgram() const
 {
-	cout << degree;
+	cout << program;
 }
+
+void Student::printName() const
+{
+	cout << name;
+}
+
