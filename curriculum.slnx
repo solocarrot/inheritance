@@ -8,4 +8,5 @@
   </Folder>
   <Project Path="curriculum project/curriculum project.vcxproj" />
   <Project Path="curriculum/curriculum.vcxproj" />
+  <Project Path="Polymorphism/Polymorphism.vcxproj" />
 </Solution>
