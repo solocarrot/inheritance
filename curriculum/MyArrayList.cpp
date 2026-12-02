@@ -47,20 +47,29 @@ void MyArrayList::input(const string& line)
 	for (int i = 0; line.length(); i++)
 	{
 		if (line[i] == ' ')
-		{
 			arrIndex++;
-			continue;
-		}
-		arr[arrIndex] += line[i];
+		else 
+			arr[arrIndex] += line[i];
 	}
 	if (arr[0] == "Gifted")
 	{
 		Student* std = new Gifted(arr[1], arr[2], arr[3], arr[4], arr[5], arr[6], arr[7]);
 	}
-	if (arr[0] == "ShortTermEdu")
+
+	else if (arr[0] == "ShortTermEdu")
 	{
-		Student* std = new ShrotTermEdu(arr[1], arr[2], arr[3], arr[4], arr[5], arr[6], arr[7], arr[8]);
+		Student* std = new ShortTermEdu(arr[1], arr[2], arr[3], arr[4], arr[5], arr[6], arr[7], arr[8]);
 	}
+}
+
+//void MyArrayList::printOut() const
+//{
+//	for()
+//}
+
+int MyArrayList::getSize() const
+{
+	return size;
 }
 
 
