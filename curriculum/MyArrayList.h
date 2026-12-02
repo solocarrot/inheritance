@@ -16,4 +16,13 @@ public:
 
 	void input(const string& line);
 	void resize();
+	int getSize() const;
+
+
+	//void printOut() const;
+	//{
+	//	for (int i = 0; i < size; i++)
+	//		myArrayList[i]->printOut();
+	//}
+
 };
