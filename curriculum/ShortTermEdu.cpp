@@ -33,4 +33,20 @@ ShortTermEdu::ShortTermEdu()
 	Student();
 }
 
-ShortTermEdu::ShortTermEdu(const string& , const string& , const string& , const string& , const string&)
+ShortTermEdu::ShortTermEdu(const string& theName, const string& theSubject, const string& thePhoneNum, const string& theProgram, const string& theProgramName)
+	:programName(theProgramName)
+{
+	Student(theName, theSubject, thePhoneNum, theProgram);
+}
+
+void ShortTermEdu::printKey() const
+{
+	cout << "(" << key << ")";
+}
+
+void ShortTermEdu::printOut()
+{
+	printProgram();
+	cout << " ";
+	printName();
+}
