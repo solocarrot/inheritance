@@ -5,7 +5,7 @@ Student::Student()
 Student::Student(const string& theName, const string& theSubject, const string& thePhoneNum, const string& theProgram)
 	:name(theName), subject(theSubject), phoneNum(thePhoneNum) ,program(theProgram) { }
 
-void Student::printSubNName() const
+void Student::printSub() const
 {
 	cout << "[" << subject << "]";
 }
@@ -23,5 +23,10 @@ void Student::printProgram() const
 void Student::printName() const
 {
 	cout << name;
+}
+
+void Student::printOut() const
+{
+
 }
 
