@@ -14,5 +14,5 @@ public:
 	Gifted(const string& theName, const string& theKey, const string& theSubject, const string& thePhoneNum, const string& theProgram, const string& theParentName, const string& theParentPhoneNum ,
 		const string& theMiddleShcool);
 	
-	void printOut() const;
+	void printKey() const;
 };
