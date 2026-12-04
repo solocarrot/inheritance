@@ -1,7 +1,9 @@
+#include <iostream>
+
 class Person
 {
 public:
-	Person(char* nm);
+	Person(const char* nm);
 	virtual ~Person();
 	virtual void print() const;
 	void myStrDeepCopy(char*&,const char*);
@@ -14,7 +16,7 @@ void Person::myStrDeepCopy(char*& theName, const char* nm)
 {
 	if (nm == nullptr)
 	{
-		theName == nullptr;
+		theName = nullptr;
 		return;
 	}
 
@@ -29,10 +31,70 @@ void Person::myStrDeepCopy(char*& theName, const char* nm)
 	{
 		theName[i] = nm[i];
 	}
-	theName[length +1] = '\0';
 	
 }
-Person::Person(char* nm)
+Person::Person(const char* nm)
 {
-	myStrDeepCopy(name,nm);
+	myStrDeepCopy(name,nm);																		
 }
+Person::~Person()
+{
+	delete[] name;
+}
+void Person::print() const
+{
+	std::cout << "Name : " << name << std::endl;
+}
+
+class Student: public Person
+{
+private:
+	double gpa;
+public:
+	Student(const char* nm, double gpa);
+	~Student();
+	void print() const override;
+
+};
+
+void Student::print() const
+{
+	std::cout << "gpa:" << gpa << std::endl;
+}
+
+Student::Student(const char* nm, double newGpa)
+	:Person(nm), gpa(newGpa)
+{
+}
+
+Student::~Student()
+{
+}
+
+
+
+
+
+
+//
+//int main()
+//{
+//	Person* ptr;
+//	ptr = new Person("lucia");
+//	std::cout << "person info : " << std::endl;
+//	ptr->print();
+//	delete ptr;
+//	
+//
+//	Student* ptr2;
+//	ptr2 = new Student("jony", 1.2);
+//	std::cout << "student info : " << std::endl;
+//	ptr2->print();
+//	delete ptr2;
+//	return 0;
+//
+//
+//
+//
+//
+//}
